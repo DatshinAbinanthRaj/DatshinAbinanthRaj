@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="800" height="380" role="img" aria-label="Rebar QA: Human-in-the-loop rebar checking and an automated bar bending schedule validator (BS 8666 shape codes).">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A1222"/><stop offset="1" stop-color="#0F1D36"/></linearGradient>
+<pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#1C2D4A" stroke-width="0.6"/></pattern>
+<clipPath id="r"><rect width="800" height="380" rx="18"/></clipPath></defs>
+<g clip-path="url(#r)"><rect width="800" height="380" fill="url(#b)"/><rect x="430" width="370" height="380" fill="url(#g)" opacity=".9"/>
+<rect width="800" height="4" fill="#5FD4E8"/></g>
+<rect x=".5" y=".5" width="799" height="379" rx="18" fill="none" stroke="#24395C"/>
+<g font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif">
+<text x="44" y="62" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" letter-spacing="2.5" fill="#5FD4E8">ENGINEERING QA</text>
+<text x="44" y="116" font-size="31" font-weight="650" fill="#EEF3FA">Rebar QA</text>
+<text x="44" y="158" font-size="17" fill="#A9BBD3">Human-in-the-loop rebar checking and</text>
+<text x="44" y="183" font-size="17" fill="#A9BBD3">an automated bar bending schedule</text>
+<text x="44" y="208" font-size="17" fill="#A9BBD3">validator (BS 8666 shape codes).</text>
+<rect x="44" y="272" width="68" height="30" rx="15" fill="none" stroke="#24395C"/><text x="78" y="292" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#A9BBD3">Python</text>
+<rect x="121.6" y="272" width="68" height="30" rx="15" fill="none" stroke="#24395C"/><text x="155" y="292" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#A9BBD3">SQLite</text>
+<rect x="199.2" y="272" width="85" height="30" rx="15" fill="none" stroke="#24395C"/><text x="242" y="292" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#A9BBD3">openpyxl</text>
+<circle cx="52" cy="338" r="5" fill="#4FD1A5"/><text x="66" y="343" font-size="15" fill="#A9BBD3">Public · 105 tests pass (projects 001, 004)</text>
+</g>
+<g transform="translate(72 20) scale(0.92)"><g transform="translate(470 80)" fill="none" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12">
+<path d="M30 40V180H250V40" stroke="#5FD4E8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M30 205H250M30 198v14M250 198v14" stroke="#5A7598"/>
+<text x="140" y="228" text-anchor="middle" fill="#5A7598" stroke="none">SHAPE CODE · BS 8666</text>
+<path d="M10 40v140M3 40h14M3 180h14" stroke="#5A7598"/>
+<circle cx="250" cy="40" r="22" fill="#0A1222" stroke="#4FD1A5" stroke-width="2"/>
+<path d="M240 40l7 7 13-14" stroke="#4FD1A5" stroke-width="3" stroke-linecap="round"/>
+<path d="M60 70h160M60 100h120M60 130h140" stroke="#7FA6D6" opacity=".35" stroke-dasharray="4 6"/></g></g>
+</svg>
