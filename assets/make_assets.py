@@ -6,7 +6,7 @@ Outputs to ../datshinabinanthraj/assets/:
   building.svg                        "currently building" strip
 Design: Nordic navy + arctic cyan, engineering drawing that becomes an evaluation network.
 """
-import os
+import os, base64
 
 OUT = os.path.dirname(os.path.abspath(__file__))
 os.makedirs(OUT, exist_ok=True)
@@ -161,22 +161,25 @@ def banner(theme):
     return "\n".join(s)
 
 
-# ---------------- project cards ----------------
-C = THEMES["dark"]
+# ---------------- project cards (hand-drawn paper style) ----------------
+C = dict(bg1="#FFFFFF", bg2="#FBF7EE", grid="#E9E2D2", major="#C9C1AE", line="#3A4048", node="#1A9E6B",
+         text="#1F2328", sub="#5B6168", accent="#1A9E6B", dim="#8B8F94", ok="#1A9E6B", pulse="#1A9E6B")
+FONT64 = base64.b64encode(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "caveat-sub.woff2"), "rb").read()).decode()
+HANDSTYLE = ('<style>@font-face{font-family:Caveat;src:url(data:font/woff2;base64,' + FONT64 + ') format("woff2");font-weight:600}</style>'
+             '<filter id="rough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7"/>'
+             '<feDisplacementMap in="SourceGraphic" scale="2.4"/></filter>')
+HAND = "Caveat, 'Comic Sans MS', cursive"
 
 
 def card(slug, label, title, line1, line2, stack, status, art):
     W, H = 800, 380
     s = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{title}: {line1} {line2}">',
-         f'''<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{C['bg1']}"/><stop offset="1" stop-color="{C['bg2']}"/></linearGradient>
-<pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="{C['grid']}" stroke-width="0.6"/></pattern>
-<clipPath id="r"><rect width="{W}" height="{H}" rx="18"/></clipPath></defs>
-<g clip-path="url(#r)"><rect width="{W}" height="{H}" fill="url(#b)"/><rect x="430" width="370" height="{H}" fill="url(#g)" opacity=".9"/>
-<rect width="{W}" height="4" fill="{C['accent']}"/></g>
-<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="18" fill="none" stroke="{C['major']}"/>''',
+         f'''<defs>{HANDSTYLE}<pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="{C['grid']}"/></pattern></defs>
+<rect width="{W}" height="{H}" rx="18" fill="{C['bg2']}"/><rect width="{W}" height="{H}" rx="18" fill="url(#g)"/>
+<rect x="6" y="6" width="{W-12}" height="{H-12}" rx="16" fill="none" stroke="{C['text']}" stroke-width="2.5" filter="url(#rough)"/>''',
          f'<g font-family="{FONT}">',
          f'<text x="44" y="62" font-family="{MONO}" font-size="14" letter-spacing="2.5" fill="{C["accent"]}">{label}</text>',
-         f'<text x="44" y="116" font-size="31" font-weight="650" fill="{C["text"]}">{title}</text>']
+         f'<text x="44" y="118" font-family="{HAND}" font-weight="600" font-size="46" fill="{C["text"]}">{title}</text>']
     words, cur, lines = (line1 + " " + line2).split(), "", []
     for w_ in words:
         if len(cur + " " + w_) > 38:
@@ -209,7 +212,7 @@ art_eval = f'''<g transform="translate(470 70)" font-family="{MONO}" font-size="
     f'<rect x="20" y="{54+i*42}" width="{w}" height="10" rx="5" fill="{L}" opacity=".45"/>'
     f'<circle cx="252" cy="{59+i*42}" r="11" fill="{OK if ok else "none"}" stroke="{OK if ok else "#E08A7A"}" stroke-width="1.6"/>'
     + (f'<path d="M246 {59+i*42}l4 4 7-8" fill="none" stroke="{C["bg1"]}" stroke-width="2.2" stroke-linecap="round"/>' if ok
-       else f'<path d="M247 {54+i*42}l10 10M257 {54+i*42}l-10 10" stroke="#E08A7A" stroke-width="1.6"/>')
+       else f'<path d="M247 {54+i*42}l10 10M257 {54+i*42}l-10 10" stroke="#D0644F" stroke-width="1.6"/>')
     for i, (w, ok) in enumerate([(170, 1), (140, 1), (190, 0), (120, 1)])) + '</g>'
 
 art_hd = f'''<g transform="translate(480 62)" font-family="{MONO}" font-size="12">
@@ -219,7 +222,7 @@ art_hd = f'''<g transform="translate(480 62)" font-family="{MONO}" font-size="12
     for r in range(4) for c in range(4)
     for op in [[.9, .55, .35, .6, .55, .9, .45, .3, .35, .45, .9, .5, .6, .3, .5, .9][r*4+c]]) + \
     f'<path d="M232 60h40M232 112h40M232 164h40M232 216h40" stroke="{L}" opacity=".5"/>' \
-    f'<circle cx="280" cy="60" r="5" fill="{OK}"/><circle cx="280" cy="112" r="5" fill="{OK}"/><circle cx="280" cy="164" r="5" fill="#E0B25A"/><circle cx="280" cy="216" r="5" fill="{OK}"/></g>'
+    f'<circle cx="280" cy="60" r="5" fill="{OK}"/><circle cx="280" cy="112" r="5" fill="{OK}"/><circle cx="280" cy="164" r="5" fill="#C98A1B"/><circle cx="280" cy="216" r="5" fill="{OK}"/></g>'
 
 art_rebar = f'''<g transform="translate(470 80)" fill="none" font-family="{MONO}" font-size="12">
 <path d="M30 40V180H250V40" stroke="{N}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -233,7 +236,7 @@ art_rebar = f'''<g transform="translate(470 80)" fill="none" font-family="{MONO}
 art_fair = f'''<g transform="translate(490 60)" font-family="{MONO}" font-size="12">
 <text x="0" y="12" fill="{D}">DEMOGRAPHIC PARITY RATIO</text>
 <path d="M0 230H270" stroke="{C['major']}"/>
-<rect x="30" y="{230-0.30*190:.0f}" width="70" height="{0.30*190:.0f}" rx="4" fill="#E08A7A" opacity=".85"/>
+<rect x="30" y="{230-0.30*190:.0f}" width="70" height="{0.30*190:.0f}" rx="4" fill="#D0644F" opacity=".85"/>
 <rect x="160" y="{230-0.97*190:.0f}" width="70" height="{0.97*190:.0f}" rx="4" fill="{OK}" opacity=".9"/>
 <text x="65" y="{222-0.30*190:.0f}" text-anchor="middle" fill="{C['text']}">0.30</text>
 <text x="195" y="{222-0.97*190:.0f}" text-anchor="middle" fill="{C['text']}">0.97</text>
@@ -283,19 +286,18 @@ def building():
     ]
     s = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" '
          f'aria-label="Currently building: ' + "; ".join(f"{a} ({c.lower()}): {b}" for a, b, c in rows) + '">',
-         f'''<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{C['bg1']}"/><stop offset="1" stop-color="{C['bg2']}"/></linearGradient>
-<pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="{C['grid']}" stroke-width="0.6"/></pattern></defs>
-<rect width="{W}" height="{H}" rx="18" fill="url(#b)"/><rect width="{W}" height="{H}" rx="18" fill="url(#g)" opacity=".5"/>
-<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="18" fill="none" stroke="{C['major']}"/>
+         f'''<defs>{HANDSTYLE}<pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="{C['grid']}"/></pattern></defs>
+<rect width="{W}" height="{H}" rx="18" fill="{C['bg2']}"/><rect width="{W}" height="{H}" rx="18" fill="url(#g)"/>
+<rect x="6" y="6" width="{W-12}" height="{H-12}" rx="16" fill="none" stroke="{C['text']}" stroke-width="2.5" filter="url(#rough)"/>
 <text x="48" y="60" font-family="{MONO}" font-size="15" letter-spacing="3" fill="{C['accent']}">CURRENTLY BUILDING</text>''']
     colw = (W - 96) / 4
     for i, (name, desc, st) in enumerate(rows):
         x = 48 + i * colw
-        col = {"PLANNED": D, "TESTING": "#E0B25A"}.get(st, C['accent'])
-        s.append(f'<rect x="{x}" y="92" width="{colw-24:.0f}" height="168" rx="12" fill="{C["bg1"]}" stroke="{C["major"]}"/>')
+        col = {"PLANNED": D, "TESTING": "#C98A1B"}.get(st, C['accent'])
+        s.append(f'<rect x="{x}" y="92" width="{colw-24:.0f}" height="168" rx="12" fill="{C["bg1"]}" stroke="{C["text"]}" stroke-width="2" filter="url(#rough)"/>')
         s.append(f'<circle cx="{x+28}" cy="126" r="5" fill="{col}"/>'
                  f'<text x="{x+42}" y="131" font-family="{MONO}" font-size="12" letter-spacing="1.5" fill="{col}">{st}</text>')
-        s.append(f'<text x="{x+24}" y="182" font-family="{FONT}" font-size="26" font-weight="650" fill="{C["text"]}">{name}</text>')
+        s.append(f'<text x="{x+24}" y="182" font-family="{HAND}" font-size="38" font-weight="600" fill="{C["text"]}">{name}</text>')
         words, line, lines = desc.split(), "", []
         for w in words:
             if len(line + " " + w) > 30:
