@@ -1,10 +1,4 @@
-<a href="https://www.datshinabinanth.com/">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img src="assets/banner-static.png" width="100%" alt="Datshin Abinanth Raj, Helsinki, Finland. AI Evaluation, Intelligent Systems, Engineering. A reinforced concrete beam drawing whose bar intersections feed an evaluation network that ends in a validated check.">
-</picture>
-</a>
+<a href="https://www.datshinabinanth.com/"><img src="assets/banner-robot.svg" width="100%" alt="Hand-drawn animated banner: Hi, I'm Datshin. AI evaluation, human data, structural engineering, Helsinki, Finland. A small robot with a clipboard checks a beam drawing being plotted on a drafting board, ticks its checklist and says verified. Motto: measure, check, improve."></a>
 
 ### AI evaluation · Human data · Engineering intelligence
 
