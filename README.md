@@ -1,64 +1,100 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,50:A78BFA,100:FE428E&height=240&section=header&text=Datshin%20Abinanth%20Raj&fontSize=62&fontColor=ffffff&animation=twinkling&desc=AI%20Evaluation%20%C2%B7%20Human%20Data%20%C2%B7%20Engineering%20QA&descAlignY=72&descSize=20" alt="Datshin Abinanth Raj: AI Evaluation, Human Data, Engineering QA" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Datshin%20Abinanth%20Raj&fontSize=70&animation=twinkling" alt="Datshin Abinanth Raj profile header" />
 </p>
 
+<!-- Title -->
 <h3 align="center">
-  <samp>&gt; Hey there! I am <b><a target="_blank" href="https://www.linkedin.com/in/datshin-abinanth-raj-n-h-a09144176/">Datshin Abinanth Raj</a></b></samp>
+    <samp>
+        &gt; Hey There!, I am
+        <b><a target="_blank" href="https://www.linkedin.com/in/datshin-abinanth-raj-n-h-a09144176/">Datshin Abinanth Raj</a></b>
+    </samp>
 </h3>
 
+<br>
+
 <p align="center">
-<samp>「 AI evaluator building tools that make model output easier to verify 」</samp>
+<samp>
+「 AI evaluator building tools for human feedback, AI quality and engineering QA 」
+</samp>
 </p>
 
 <p align="center">
-  <a href="https://www.datshinabinanth.com/"><img src="https://img.shields.io/badge/website-datshinabinanth.com-36BCF7?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
-  <a href="https://www.linkedin.com/in/datshin-abinanth-raj-n-h-a09144176/"><img src="https://img.shields.io/badge/LinkedIn-connect-A78BFA?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <img src="https://img.shields.io/badge/based%20in-Helsinki%2C%20Finland-FE428E?style=flat-square" alt="Based in Helsinki, Finland" />
-  <img src="https://img.shields.io/badge/open%20to-AI%20evaluation%20%26%20human%20data%20roles-3FE0A0?style=flat-square" alt="Open to AI evaluation and human data roles" />
+  <a href="https://www.datshinabinanth.com/">
+    <img src="https://img.shields.io/badge/website-live-22c55e?style=flat-square&logo=googlechrome&logoColor=white" alt="Website live" />
+  </a>
+  <a href="https://github.com/DatshinAbinanthRaj/DatshinAbinanthRaj">
+    <img src="https://img.shields.io/badge/profile%20repo-system%20README-a78bfa?style=flat-square&logo=github" alt="Profile repository badge" />
+  </a>
+  <a href="./docs/pages/COLLAB.md">
+    <img src="https://img.shields.io/badge/open%20to-collaboration-f59e0b?style=flat-square" alt="Open to collaboration" />
+  </a>
+</p>
+
+
+<p align="center">
+  <img src="./assets/system/start_here_control_surface.svg" width="92%" alt="Start Here control surface linking the README to the website, projects, and collaboration path" />
 </p>
 
 <p align="center">
-  <img src="./assets/neon/hud.svg" width="94%" alt="Start here: datshin.system panel. Role AI evaluation, human feedback and AI quality. Based in Helsinki, Finland. 10+ years structural CAD and BIM. Open to AI evaluation and human data roles." />
+  <a href="https://www.datshinabinanth.com/"><b>Website</b></a>
+  &nbsp;|&nbsp;
+  <a href="./docs/pages/PROJECTS.md"><b>Projects</b></a>
+  &nbsp;|&nbsp;
+  <a href="./docs/pages/COLLAB.md"><b>Collaboration</b></a>
 </p>
 
-<img src="./assets/neon/divider-nodes.svg" width="100%" alt="" />
+[![divider_cyber_cycle](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle.svg)](https://github.com/DatshinAbinanthRaj)
 
+<!-- Title -->
 <p align="center">
-  <img src="./assets/neon/title-projects.svg" width="100%" alt="Project access" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/DatshinAbinanthRaj/ai-evaluation-portfolio"><img width="84%" src="./assets/neon/portal-eval.svg" alt="AI Evaluation Toolkit: 12 small, tested Python tools for checking model output. All 12 pass tests." /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/DatshinAbinanthRaj/AI-Projects-by-Datshin/tree/main/projects/hdm-002-annotation-quality-control-dashboard"><img width="45%" src="./assets/neon/portal-humandata.svg" alt="Human Data Intelligence: annotation QC, ops KPIs and annotator agreement. 72 tests pass." /></a>
-  <a href="https://github.com/DatshinAbinanthRaj/AI-Projects-by-Datshin/tree/main/projects/hdm-004-automated-bbs-validator"><img width="45%" src="./assets/neon/portal-rebarqa.svg" alt="Rebar QA: human-in-the-loop checking and a bar bending schedule validator. 105 tests pass." /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/DatshinAbinanthRaj/eu-ai-act-fairness-audit"><img width="45%" src="./assets/neon/portal-fairness.svg" alt="Fairness Audit: EU AI Act team project, parity ratio 0.30 to 0.97." /></a>
-  <a href="https://github.com/DatshinAbinanthRaj/pulsetrace-rppg-deepfake-screening"><img width="45%" src="./assets/neon/portal-pulsetrace.svg" alt="PulseTrace: deepfake screening aid using rPPG signals. 42 tests, synthetic benchmark." /></a>
-</p>
-
-<p align="center"><sub>All projects are built with AI coding assistance; I design, review and test them. Data is synthetic or public.</sub></p>
-
-<img src="./assets/neon/divider-pulse.svg" width="100%" alt="" />
-
-<p align="center">
-  <img src="./assets/neon/title-core.svg" width="100%" alt="System core" />
+  <img src="./assets/system/system_access_title.svg" width="100%" alt="System access section title" />
 </p>
 
 <p align="center">
-  <img src="./assets/neon/core.svg" width="100%" alt="Who: AI trainer at micro1 since March 2026. Before: 10+ years structural CAD, rebar detailing and BIM. Study: BBA Business IT at Haaga-Helia, in progress. Focus: human evaluation of LLMs, agent reliability, human data quality." />
+
+<a href="https://www.datshinabinanth.com/">
+  <img width="82%" src="./assets/system/portal_main.svg" alt="Datshin main system portal" />
+</a>
+
 </p>
 
-<img src="./assets/neon/divider-nodes.svg" width="100%" alt="" />
+<p align="center">
 
-# 🛠 Technologies, Domains and Current Builds
+<a href="https://github.com/DatshinAbinanthRaj/ai-evaluation-portfolio">
+  <img width="32%" src="./assets/system/eval_lab.svg" alt="Eval Lab: 12 tested tools for checking model output" />
+</a>
+<a href="https://github.com/DatshinAbinanthRaj/AI-Projects-by-Datshin/tree/main/projects/hdm-002-annotation-quality-control-dashboard">
+  <img width="32%" src="./assets/system/human_data_lab.svg" alt="Human Data Lab: annotation QC, KPIs and agreement analytics" />
+</a>
+<a href="https://github.com/DatshinAbinanthRaj/AI-Projects-by-Datshin/tree/main/projects/hdm-004-automated-bbs-validator">
+  <img width="32%" src="./assets/system/qa_forge.svg" alt="QA Forge: rebar QA and schedule validation" />
+</a>
+
+</p>
+
+<p align="center">
+  <a href="./docs/pages/PROJECTS.md">
+    <img width="34%" src="./assets/system/explore_projects_button.svg" alt="Explore Projects" />
+  </a>
+</p>
+
+
+[![divider_cyber_cycle_mirrored](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle_mirrored.svg)](https://github.com/DatshinAbinanthRaj)
+
+<p align="center">
+  <img src="./assets/system/datshin_core.svg" width="100%" alt="System core panel: evaluation work, interests and philosophy" />
+</p>
+
+
+[![divider_data_capsul](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_data_capsul.svg)](https://github.com/DatshinAbinanthRaj)
+
+
+# 🛠 Technologies, Projects, and Domains
 
 <table border="0" cellspacing="10" cellpadding="0">
 <tr>
 
+<!-- LEFT: TOOLS -->
 <td width="420" valign="top" align="center">
 
 <h3>🛠 Technologies</h3>
@@ -93,48 +129,69 @@
 <img src="https://img.shields.io/badge/Revit-186BFF?style=flat-square&logo=autodesk&logoColor=white" alt="Revit"/>
 <img src="https://img.shields.io/badge/Navisworks-0696D7?style=flat-square&logo=autodesk&logoColor=white" alt="Navisworks"/>
 <img src="https://img.shields.io/badge/SOFiCAD-444?style=flat-square" alt="SOFiCAD"/>
-<img src="https://img.shields.io/badge/RebarCAD-444?style=flat-square" alt="RebarCAD"/>
 <img src="https://img.shields.io/badge/UiPath-FA4616?style=flat-square&logo=uipath&logoColor=white" alt="UiPath"/>
 
 </td>
 
+<!-- PROJECTS -->
+<td width="260" valign="top" align="center">
+
+<h3>🧪 Projects</h3>
+<br>
+
+<div style="width:220px;">
+  <a href="docs/pages/PROJECTS.md">
+    <img src="assets/system/projects_panel.svg" width="220" alt="Projects navigation panel">
+  </a>
+</div>
+
+</td>
+
+<!-- AI DOMAINS -->
 <td width="260" valign="top" align="center">
 
 <h3>🧠 AI Domains</h3>
 <br>
-<img src="./assets/neon/panel-domains.svg" width="220" alt="AI domains: AI evaluation, human feedback, rubric design, data quality, responsible AI, AI agents">
 
-</td>
-
-<td width="260" valign="top" align="center">
-
-<h3>🧪 Building</h3>
-<br>
-<img src="./assets/neon/panel-building.svg" width="220" alt="Currently building: AgentProof (private, in development), StructReview AI (testing), Expert Discovery AI (not yet public). EvalBench planned.">
+<div style="width:220px;">
+    <a href="docs/pages/AI_DOMAIN.md">
+        <img src="assets/system/ai_domains_panel.svg" width="220" alt="AI domains navigation panel">
+    </a>
+</div>
 
 </td>
 
 </tr>
 </table>
 
-<img src="./assets/neon/divider-pulse.svg" width="100%" alt="" />
+[![divider_circuit_pulse_bar](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_circuit_pulse_bar.svg)](https://github.com/DatshinAbinanthRaj)
 
-### 📊 GitHub Activity
+### 📊 Vital Statistics
+
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DatshinAbinanthRaj&theme=radical" alt="GitHub contribution summary for DatshinAbinanthRaj" />
+  <img src="https://streak-stats.demolab.com/?user=DatshinAbinanthRaj&theme=radical" alt="Streak" />
 </p>
 
-<img src="./assets/neon/divider-nodes.svg" width="100%" alt="" />
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DatshinAbinanthRaj&theme=radical" alt="GitHub profile contribution summary" />
+</p>    
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=DatshinAbinanthRaj&label=PROFILE%20VIEWS&color=36BCF7&style=flat-square" alt="Views" />
+</p>
+
+[![divider_dual_energy_tracks](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg)](https://github.com/DatshinAbinanthRaj)
 
 <table width="100%" border="0" cellspacing="10" cellpadding="0">
 <tr>
 
+<!-- LEFT: COLLAB -->
 <td width="33%" valign="top">
 
 <h2>🤝 Collaboration</h2>
 
-Open to work and collaboration on:
+I’m open to collaborating on:
 
 <ul>
   <li>AI evaluation and rubric design</li>
@@ -145,28 +202,56 @@ Open to work and collaboration on:
 
 </td>
 
+<!-- MIDDLE: PANEL -->
 <td width="34%" align="center" valign="middle">
-  <img src="./assets/neon/panel-collab.svg" width="200" alt="Collaboration areas: AI evaluation, human data ops, engineering plus AI, QA automation. Helsinki or remote." />
+    <a href="docs/pages/COLLAB.md">
+        <img src="assets/system/collaboration_panel.svg" width="200px" alt="Collaboration navigation panel" />
+    </a>
 </td>
 
+<!-- RIGHT: CONTACT -->
 <td width="33%" valign="top" align="center">
 
 <h2>📫 Contact</h2>
+
 <br>
 
-<a href="https://www.datshinabinanth.com/"><img src="https://img.shields.io/badge/Website-datshinabinanth.com-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+<a href="https://www.datshinabinanth.com/">
+  <img src="https://img.shields.io/badge/Personal%20Website-datshinabinanth.com-36BCF7?style=for-the-badge&logo=google-chrome" alt="Personal website link">
+</a>
 <br><br>
-<a href="mailto:abinanth28@gmail.com"><img src="https://img.shields.io/badge/Email-abinanth28@gmail.com-FE428E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+
+<a href="mailto:abinanth28@gmail.com">
+  <img src="https://img.shields.io/badge/email-abinanth28@gmail.com-red?style=for-the-badge&logo=gmail" alt="Email contact link">
+</a>
 <br><br>
-<a href="https://www.linkedin.com/in/datshin-abinanth-raj-n-h-a09144176/"><img src="https://img.shields.io/badge/LinkedIn-datshin--abinanth--raj-A78BFA?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+
+<a href="https://www.linkedin.com/in/datshin-abinanth-raj-n-h-a09144176/">
+  <img src="https://img.shields.io/badge/linkedin-datshin--abinanth--raj-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn profile link">
+</a>
 
 </td>
 
 </tr>
 </table>
 
-<p align="center"><samp>⚡ measure · check · improve</samp></p>
+[![divider_dual_energy_tracks](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg)](https://github.com/DatshinAbinanthRaj)
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FE428E,50:A78BFA,100:36BCF7&height=110&section=footer" alt="" />
+⚡ Building tools that make AI output easier to verify
+</p>
+<p align="center">
+Star ⭐ the repos if they helped you!
+</p>
+
+<p align="center">
+  <a href="./docs/pages/PROJECTS.md">Projects</a> ·
+  <a href="./docs/pages/AI_DOMAIN.md">AI Domains</a> ·
+  <a href="./docs/pages/COLLAB.md">Collaboration</a>
+</p>
+
+<p align="center"><sub>Animated dividers from <a href="https://github.com/HiradEmami/readme-ux-kit">readme-ux-kit</a> by Hirad Emamialagha (MIT).</sub></p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer&width=100" alt="Profile footer wave"/>
 </p>
