@@ -1,72 +1,58 @@
-# Datshin Abinanth Raj
+<a href="https://www.datshinabinanth.com/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img src="assets/banner-static.png" width="100%" alt="Datshin Abinanth Raj, Helsinki, Finland. AI Evaluation, Intelligent Systems, Engineering. A reinforced concrete beam drawing whose bar intersections feed an evaluation network that ends in a validated check.">
+</picture>
+</a>
 
-**AI Evaluation · Human Data Operations · Structural CAD/BIM** · Helsinki, Finland
+### AI evaluation · Human data · Engineering intelligence
 
-I spent ten years in structural CAD, reinforcement detailing and BIM coordination in India, Germany and the UK. Since March 2026 I have been an **AI Trainer at micro1**. In that role I write engineering and STEM evaluation tasks, design scoring rubrics, and check model answers against drawings, reports and calculations. I am finishing a BBA in Business Information Technology at Haaga-Helia UAS. My aim is a role in human data operations, AI evaluation or AI quality management.
+I'm Datshin, based in Helsinki. Since March 2026 I've been an AI trainer at micro1. I write engineering and STEM evaluation tasks, design scoring rubrics, and check model answers against drawings, reports and calculations. Before that I spent ten years in structural CAD, rebar detailing and BIM coordination across India, Germany and the UK, and that is where my habit of checking every number comes from.
 
-## Repositories
+The projects here focus on making AI output easier to verify: evaluation tools, human-data quality analytics, and QA checks for engineering documents. They are built with AI coding assistance. I design them, review them and can explain how each one works.
 
-### AI evaluation and human data
+## Selected projects
 
-| Repository | What it is |
-|---|---|
-| [ai-evaluation-portfolio](https://github.com/DatshinAbinanthRaj/ai-evaluation-portfolio) | 12 small Python evaluation tools with automated tests: evidence spans, unit-aware numeric checks, annotation agreement, agent trace auditing and regression gates. Synthetic data, built with AI assistance. |
-| [AI-Projects-by-Datshin](https://github.com/DatshinAbinanthRaj/AI-Projects-by-Datshin) | A growing set of human-data and engineering QA projects. So far: human-in-the-loop rebar QA, an annotation quality-control dashboard, an LLM response scoring engine, an automated bar bending schedule validator, a human-data operations KPI dashboard and a multi-annotator agreement analyzer. |
-| [eu-ai-act-fairness-audit](https://github.com/DatshinAbinanthRaj/eu-ai-act-fairness-audit) | Haaga-Helia team project. I built the model, ran the per-group fairness audit with Fairlearn, tested two mitigations and made the charts. Mitigation raised the demographic-parity ratio from 0.30 to 0.97, and accuracy fell from 85.2% to 83.1%. |
-| [pulsetrace-rppg-deepfake-screening](https://github.com/DatshinAbinanthRaj/pulsetrace-rppg-deepfake-screening) | Deepfake screening aid that checks facial blood-flow signals (rPPG). Includes a CLI, a Streamlit UI and 42 tests. Benchmarks are synthetic only. |
+<p align="center">
+<a href="https://github.com/DatshinAbinanthRaj/ai-evaluation-portfolio"><img src="assets/card-eval.svg" width="49%" alt="AI Evaluation Toolkit: 12 small, tested tools for checking model output. Python, pytest. Public, all 12 projects pass tests."></a>
+<a href="https://github.com/DatshinAbinanthRaj/AI-Projects-by-Datshin/tree/main/projects/hdm-002-annotation-quality-control-dashboard"><img src="assets/card-humandata.svg" width="49%" alt="Human Data Intelligence: annotation QC dashboard, operations KPIs and multi-annotator agreement analysis on synthetic data. 72 tests pass."></a>
+</p>
+<p align="center">
+<a href="https://github.com/DatshinAbinanthRaj/AI-Projects-by-Datshin/tree/main/projects/hdm-004-automated-bbs-validator"><img src="assets/card-rebarqa.svg" width="49%" alt="Rebar QA: human-in-the-loop rebar checking and an automated bar bending schedule validator for BS 8666 shape codes. 105 tests pass."></a>
+<a href="https://github.com/DatshinAbinanthRaj/eu-ai-act-fairness-audit"><img src="assets/card-fairness.svg" width="49%" alt="EU AI Act Fairness Audit: Haaga-Helia team project. Demographic parity ratio improved from 0.30 at baseline to 0.97 after mitigation."></a>
+</p>
+<p align="center">
+<a href="https://github.com/DatshinAbinanthRaj/pulsetrace-rppg-deepfake-screening"><img src="assets/card-pulsetrace.svg" width="49%" alt="PulseTrace: deepfake screening aid comparing rPPG blood-flow signals across facial regions. 42 tests pass, synthetic benchmark only."></a>
+</p>
 
-### Software and workshops
+| Project | What I actually did | Limits |
+|---|---|---|
+| [AI Evaluation Toolkit](https://github.com/DatshinAbinanthRaj/ai-evaluation-portfolio) | Defined each check (evidence spans, unit-aware numbers, agreement, agent traces, regression gates) and reviewed the tests | Synthetic data; small tools, not a platform |
+| Human Data Intelligence ([002](https://github.com/DatshinAbinanthRaj/AI-Projects-by-Datshin/tree/main/projects/hdm-002-annotation-quality-control-dashboard) · [005](https://github.com/DatshinAbinanthRaj/AI-Projects-by-Datshin/tree/main/projects/hdm-005-human-data-operations-kpi-dashboard) · [006](https://github.com/DatshinAbinanthRaj/AI-Projects-by-Datshin/tree/main/projects/hdm-006-multi-annotator-agreement-analyzer)) | Chose the KPIs and quality gates a human-data team would use, such as gold accuracy, kappa and rework | Simulated annotation data |
+| Rebar QA ([001](https://github.com/DatshinAbinanthRaj/AI-Projects-by-Datshin/tree/main/projects/hdm-001-human-in-the-loop-rebar-qa) · [004](https://github.com/DatshinAbinanthRaj/AI-Projects-by-Datshin/tree/main/projects/hdm-004-automated-bbs-validator)) | Wrote the detailing rules from my own BS 8666 work | Prototype; not for live projects without engineering review |
+| [EU AI Act Fairness Audit](https://github.com/DatshinAbinanthRaj/eu-ai-act-fairness-audit) | Built the model, the per-group audit and the two mitigation tests in a team of five | One public dataset (Adult Census) |
+| [PulseTrace](https://github.com/DatshinAbinanthRaj/pulsetrace-rppg-deepfake-screening) | Specified the method and verdict rules and reviewed the results | Tested on synthetic faces only; no real-world accuracy claim |
 
-| Repository | What it is |
-|---|---|
-| [ShopLedger (fork)](https://github.com/DatshinAbinanthRaj/ShopLedger) | OpenAI x GeeksforGeeks "Build with Codex" workshop. I fixed tickets in an unfamiliar Node/Express codebase. The 30 tests and CI pass, and a draft PR to upstream is open. The upstream author keeps credit for the original app. |
-| [draftinghelpbot](https://github.com/DatshinAbinanthRaj/draftinghelpbot) | Small web helper for drafting questions. |
-| [portfolio](https://github.com/DatshinAbinanthRaj/portfolio) | Source of my personal website (Astro). |
+<img src="assets/building.svg" width="100%" alt="Currently building: AgentProof, AI agent evaluation and reliability (private, in development); StructReview AI, structural drawing review assistant (testing); Expert Discovery AI, exploration and fairness in expert selection (not yet public); EvalBench, LLM evaluation and benchmarking framework (planned).">
 
-### Earlier machine learning practice
+## Research and learning
 
-| Repository | What it is |
-|---|---|
-| [MachineLearning_Algorithms_DatshinAbinanth](https://github.com/DatshinAbinanthRaj/MachineLearning_Algorithms_DatshinAbinanth) | Classic ML algorithms implemented in Python while I studied the topic. |
-| [lung-cancer-classification](https://github.com/DatshinAbinanthRaj/lung-cancer-classification) | Decision tree and PCA classifier in a Jupyter notebook. |
+- **Bachelor's thesis (in progress):** how Finnish AEC firms adopt AI in BIM workflows. A qualitative interview study at Haaga-Helia UAS, due spring 2027.
+- **Current interests:** human evaluation of LLMs, AI agent reliability, evaluation in engineering domains, and human data quality.
 
-## Haaga-Helia projects (2026)
+## Tools
 
-- **Bachelor's thesis:** AI adoption in BIM workflows in Finnish AEC firms. A qualitative interview study using the TOE framework; graduation expected spring 2027.
-- **Applied AI:** fairness audit of a high-risk AI use case under the EU AI Act (repository above).
-- **Digital Service Prototyping:** "Market Cards", a Google Stitch prototype for Boating Finland. Usability tested with 5 participants.
-- **Digital User Experience:** UX research on the Tuudo student app, covering a survey, a Figma Make prototype and think-aloud tests.
-- **AI Augmented Business:** an AI strategy and roadmap for YIT, plus an AI maturity benchmark of Autodesk.
-- **Robotic Process Automation:** UiPath share-valuation automation using live price and exchange-rate APIs, published and deployed to Orchestrator.
-- **ICT Project Management:** EV car-sharing project charter, and an AGPM Scrum simulation in which I was Scrum Master.
-- **IKEA Finland:** an ED&I communication plan made during an Erasmus+ intensive week in Brussels.
+| AI and evaluation | Used in these repos | Engineering | Business and operations |
+|---|---|---|---|
+| Rubric design, answer verification, annotation QA, inter-annotator agreement, fairness auditing | Python, pandas, scikit-learn, Fairlearn, Streamlit, SQLite, pytest, Jupyter | AutoCAD, CADS RC, RebarCAD, SOFiCAD, Revit, Navisworks, Tekla (basic), Eurocode 2, DIN 1045, BS 8666 | QA and technical review, team leadership (8–10 drafters), documentation, UiPath RPA |
 
-## In progress
+**Certificates:** Elements of AI (University of Helsinki, 2 ECTS) · AI Agent Fundamentals (KAMK) · Introduction to Agents (Mercor) · Build with Codex (OpenAI × GeeksforGeeks) · UiPath Introduction to Automation · 9 LinkedIn Learning certificates
 
-- **Expert discovery study:** a bandit simulation of how always picking the "best" expert affects exploration and fairness in AI-driven selection. Not yet public.
-- **StructReview:** a structural drawing review assistant, currently in testing.
-- **Jarvis Leo:** a personal AI assistant running locally on my laptop.
+**Education:** BBA in Business Information Technology, Haaga-Helia UAS (in progress) · Computer Science Certificate of Completion (30 US credits), Golden Gate University · Diploma in Civil Engineering
 
-## Certificates
-
-- **Elements of AI**, University of Helsinki and MinnaLearn, 2 ECTS (Dec 2026). [Verify](https://certificates.mooc.fi/validate/ctlrq090x7e)
-- **AI Agent Fundamentals** badge, KAMK (Nov 2026). [Verify](https://openbadgefactory.com/obv3/credentials/34401af8c9c54a96b0a3a98a3edfa30c2a62000d)
-- **Introduction to Agents**, Mercor (Oct 2026). [Verify](https://work.mercor.com/learn/verify/MRC-2026-TEXEXNJ8)
-- **Build with Codex**, OpenAI x GeeksforGeeks (Dec 2026)
-- **Introduction to Automation**, UiPath Academy (Aug 2026)
-- **LinkedIn Learning certificates (Nov 2026):** Building AI Products; Aha! Product Management; Atlassian Agile Project Management; Career Essentials in Project Management and in Data Analysis (Microsoft); SQL Essential Training; AI Essentials for Project Managers; Product Management First Steps; AZ-900 Cert Prep (prep course; I have not yet taken the exam)
-
-## Skills
-
-- **AI work:** evaluation task and rubric design, answer verification, annotation QA, inter-annotator agreement, fairness auditing
-- **Tools:** Python, pandas, scikit-learn, Fairlearn, Streamlit, Jupyter, SQL, UiPath, Power BI basics, Git/GitHub, Figma, Google Workspace
-- **Engineering:** AutoCAD, Revit, Tekla, Navisworks, SOFiCAD, RebarCAD, Solibri, ACC/BIM 360, IFC; Eurocode 2, DIN 1045, BS 8666, IS 456
-
-## Background
-
-- BBA, Business Information Technology (Digital Services), Haaga-Helia UAS, Helsinki, expected spring 2027
-- Computer Science coursework, 30 US credits, Golden Gate University
-- Diploma in Civil Engineering, Murugappa Polytechnic College (2015)
-- Structural detailing and BIM roles at Tata Projects, Assystem, Hadrian Solutions, Estatika GmbH and others (2015–2025)
-
-**Website:** [datshinabinanth.com](https://datshinabinanth.com) · **LinkedIn:** [datshin-abinanth-raj](https://www.linkedin.com/in/datshin-abinanth-raj-n-h-a09144176/) · **Email:** abinanth28@gmail.com
+<p align="center">
+<a href="https://www.datshinabinanth.com/">datshinabinanth.com</a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/datshin-abinanth-raj-n-h-a09144176/">LinkedIn</a> &nbsp;·&nbsp;
+<a href="mailto:abinanth28@gmail.com">abinanth28@gmail.com</a>
+</p>
